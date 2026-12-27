@@ -1,0 +1,12 @@
+Arabic             C1 Qwen 0.9439 0.9566, C 0.9547 0.9663 | C2 Qwen 0.9559 0.9134, C 0.9559 0.9175 | system C
+Ancient Greek      C1 Qwen 0.9896 0.9888, C 0.9959 0.9926 | C2 Qwen 0.9927 0.9931, C 0.9979 0.9988 | system C
+Classical Chinese  C1 Qwen 1.0000 1.0000, C 0.9969 0.9907 | C2 Qwen 0.9382 0.8909, C 0.9136 0.8533 | Qwen alone
+Latin              C1 Qwen 0.9953 0.9861, C 0.9921 0.9771 | C2 Qwen 0.9910 0.9946, C 0.9846 0.9906 | Qwen alone
+C1 Qwen alone 0.9822 0.9831 | system C 0.9849 0.9818 | by language 0.9865 0.9864
+   chosen on C2 alone, read on C1 : 0.9865 0.9864
+   by language minus Qwen alone +0.0042 [-0.0005, +0.0091] +0.0033 [-0.0007, +0.0075]
+   by language minus system C +0.0016 [+0.0005, +0.0029] +0.0046 [+0.0015, +0.0085]
+C2 Qwen alone 0.9695 0.9456 | system C 0.9630 0.9362 | by language 0.9708 0.9480
+   chosen on C1 alone, read on C2 : 0.9708 0.9480
+   by language minus Qwen alone +0.0013 [-0.0025, +0.0051] +0.0024 [-0.0044, +0.0089]
+   by language minus system C +0.0078 [+0.0038, +0.0119] +0.0118 [+0.0070, +0.0168]

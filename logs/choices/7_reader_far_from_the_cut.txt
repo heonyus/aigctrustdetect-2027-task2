@@ -1,0 +1,4 @@
+answers 94 of 94 | repaired: Chinese 0.70 of 30, others 1.00 of 18 | spoiled: human 0.000, LLM 0.000 of 23 each
+c1 error with the reader in the zone 0.0032, everywhere 0.0000 | by language [0.0071, 0.001, 0.0, 0.0047] -> [0.0, 0.0, 0.0, 0.0]
+c2 error with the reader in the zone 0.0144, everywhere 0.0047 | by language [0.0099, 0.0, 0.0449, 0.0026] -> [0.0, 0.0, 0.0189, 0.0]
+mean 0.0088 -> 0.0024 (-73%): PASSED

@@ -1,0 +1,60 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{"s": 24, "event": "plan", "args": {"model": "Qwen/Qwen3-1.7B-Base", "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1", "mode": "lora", "out": "/kaggle/working/out/c2_q0", "hold": "check", "hold_fold": 0, "hold_gen": 4, "hold_topic": "1,2,3,2", "view": "mix", "epochs": 1, "human_copies": 2, "lr": 0.0001, "window": 768, "texts": 16, "micro": 6144, "minutes": 40.0, "seed": 2027, "rank": 16, "gc": 0, "variety": 0, "views": "raw,norm,swapped", "test_oom": 0, "smoke": 0, "device": "cuda"}, "half_precision": true, "threads": 2, "human": 2186, "llm": 8744, "texts": 8744, "human_share": 0.5, "tokens": 3055732, "cut": 0.023}
+{"s": 63, "event": "out of memory, smaller pieces", "step": 0, "micro": 4300}
+{"s": 64, "event": "out of memory, smaller pieces", "step": 0, "micro": 3010}
+{"s": 78, "event": "train", "step": 5, "of": 546, "loss": 0.6775, "lr": 1.56e-05, "grad": 20.04, "tokens_per_s": 1583, "skipped": 0, "gib": 14.4}
+{"s": 212, "event": "train", "step": 50, "of": 546, "loss": 0.6279, "lr": 9.8e-05, "grad": 21.43, "tokens_per_s": 1820, "skipped": 0, "gib": 14.4}
+{"s": 367, "event": "train", "step": 100, "of": 546, "loss": 0.2581, "lr": 9.21e-05, "grad": 17.68, "tokens_per_s": 1837, "skipped": 0, "gib": 14.4}
+{"s": 516, "event": "train", "step": 150, "of": 546, "loss": 0.2165, "lr": 8.27e-05, "grad": 1.13, "tokens_per_s": 1839, "skipped": 0, "gib": 14.4}
+{"s": 665, "event": "train", "step": 200, "of": 546, "loss": 0.1146, "lr": 7.07e-05, "grad": 36.15, "tokens_per_s": 1850, "skipped": 0, "gib": 14.4}
+{"s": 813, "event": "train", "step": 250, "of": 546, "loss": 0.1361, "lr": 5.69e-05, "grad": 8.48, "tokens_per_s": 1852, "skipped": 0, "gib": 14.4}
+{"s": 968, "event": "train", "step": 300, "of": 546, "loss": 0.1015, "lr": 4.25e-05, "grad": 0.03, "tokens_per_s": 1856, "skipped": 0, "gib": 14.4}
+{"s": 1113, "event": "train", "step": 350, "of": 546, "loss": 0.1202, "lr": 2.88e-05, "grad": 7.56, "tokens_per_s": 1860, "skipped": 0, "gib": 14.4}
+{"s": 1262, "event": "train", "step": 400, "of": 546, "loss": 0.0912, "lr": 1.68e-05, "grad": 0.1, "tokens_per_s": 1861, "skipped": 0, "gib": 14.4}
+{"s": 1415, "event": "train", "step": 450, "of": 546, "loss": 0.0249, "lr": 7.6e-06, "grad": 0.02, "tokens_per_s": 1862, "skipped": 0, "gib": 14.4}
+{"s": 1558, "event": "train", "step": 500, "of": 546, "loss": 0.0463, "lr": 2e-06, "grad": 0.02, "tokens_per_s": 1864, "skipped": 0, "gib": 14.4}
+{"s": 1699, "event": "train", "step": 546, "of": 546, "loss": 0.0458, "lr": 2e-06, "grad": 0.15, "tokens_per_s": 1864, "skipped": 0, "gib": 14.4}
+{"s": 1699, "event": "trained", "minutes": 27.3}
+{"s": 2191, "event": "view done", "view": "raw", "texts": 4824}
+{"s": 2639, "event": "view done", "view": "norm", "texts": 4824}
+{"s": 3011, "event": "view done", "view": "swapped", "texts": 3699}
+{"s": 3011, "event": "scored", "texts": 4824, "minutes": 21.9}
+{"s": 3011, "event": "END", "minutes": 50.2}
+{"s": 21, "event": "plan", "args": {"model": "jhu-clsp/mmBERT-base", "revision": "c5955035435e2bf121cde7f3c8863ef52ff35d82", "mode": "full", "out": "/kaggle/working/out/c2_m0", "hold": "check", "hold_fold": 0, "hold_gen": 4, "hold_topic": "1,2,3,2", "view": "mix", "epochs": 2.0, "human_copies": 2, "lr": 4e-05, "window": 768, "texts": 16, "micro": 8192, "minutes": 18.0, "seed": 2027, "rank": 16, "gc": 0, "variety": 0, "views": "norm", "test_oom": 0, "smoke": 0, "device": "cuda"}, "half_precision": true, "threads": 2, "human": 2186, "llm": 8744, "texts": 17488, "human_share": 0.5, "tokens": 4745015, "cut": 0.0}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] ModernBertModel LOAD REPORT from: jhu-clsp/mmBERT-base
+Key               | Status     |  | 
+------------------+------------+--+-
+decoder.weight    | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{"s": 27, "event": "train", "step": 5, "of": 1093, "loss": 0.7286, "lr": 3.1e-06, "grad": 7.41, "tokens_per_s": 7648, "skipped": 0, "gib": 8.7}
+{"s": 49, "event": "train", "step": 50, "of": 1093, "loss": 0.5569, "lr": 3.08e-05, "grad": 24.8, "tokens_per_s": 8618, "skipped": 0, "gib": 9.9}
+{"s": 75, "event": "train", "step": 100, "of": 1093, "loss": 0.3966, "lr": 3.92e-05, "grad": 18.22, "tokens_per_s": 8739, "skipped": 0, "gib": 9.9}
+{"s": 99, "event": "train", "step": 150, "of": 1093, "loss": 0.2597, "lr": 3.82e-05, "grad": 14.3, "tokens_per_s": 8750, "skipped": 0, "gib": 9.9}
+{"s": 124, "event": "train", "step": 200, "of": 1093, "loss": 0.1824, "lr": 3.68e-05, "grad": 27.3, "tokens_per_s": 8739, "skipped": 1, "gib": 9.9}
+{"s": 149, "event": "train", "step": 250, "of": 1093, "loss": 0.1866, "lr": 3.51e-05, "grad": 42.7, "tokens_per_s": 8735, "skipped": 1, "gib": 9.9}
+{"s": 173, "event": "train", "step": 300, "of": 1093, "loss": 0.1511, "lr": 3.31e-05, "grad": 27.23, "tokens_per_s": 8747, "skipped": 1, "gib": 10.0}
+{"s": 197, "event": "train", "step": 350, "of": 1093, "loss": 0.1686, "lr": 3.08e-05, "grad": 32.19, "tokens_per_s": 8754, "skipped": 2, "gib": 10.0}
+{"s": 223, "event": "train", "step": 400, "of": 1093, "loss": 0.1391, "lr": 2.82e-05, "grad": 110.54, "tokens_per_s": 8756, "skipped": 2, "gib": 10.0}
+{"s": 248, "event": "train", "step": 450, "of": 1093, "loss": 0.1186, "lr": 2.55e-05, "grad": 16.74, "tokens_per_s": 8766, "skipped": 2, "gib": 10.0}
+{"s": 272, "event": "train", "step": 500, "of": 1093, "loss": 0.075, "lr": 2.27e-05, "grad": 60.6, "tokens_per_s": 8772, "skipped": 2, "gib": 10.0}
+{"s": 297, "event": "train", "step": 550, "of": 1093, "loss": 0.0808, "lr": 1.99e-05, "grad": 0.94, "tokens_per_s": 8776, "skipped": 2, "gib": 10.0}
+{"s": 321, "event": "train", "step": 600, "of": 1093, "loss": 0.102, "lr": 1.7e-05, "grad": 0.1, "tokens_per_s": 8780, "skipped": 2, "gib": 10.0}
+{"s": 345, "event": "train", "step": 650, "of": 1093, "loss": 0.0731, "lr": 1.42e-05, "grad": 0.03, "tokens_per_s": 8784, "skipped": 2, "gib": 10.0}
+{"s": 370, "event": "train", "step": 700, "of": 1093, "loss": 0.0597, "lr": 1.15e-05, "grad": 0.04, "tokens_per_s": 8784, "skipped": 2, "gib": 10.0}
+{"s": 395, "event": "train", "step": 750, "of": 1093, "loss": 0.0292, "lr": 9e-06, "grad": 0.0, "tokens_per_s": 8793, "skipped": 2, "gib": 10.0}
+{"s": 419, "event": "train", "step": 800, "of": 1093, "loss": 0.0398, "lr": 6.7e-06, "grad": 0.01, "tokens_per_s": 8798, "skipped": 2, "gib": 10.0}
+{"s": 444, "event": "train", "step": 850, "of": 1093, "loss": 0.0553, "lr": 4.7e-06, "grad": 0.0, "tokens_per_s": 8806, "skipped": 2, "gib": 10.0}
+{"s": 468, "event": "train", "step": 900, "of": 1093, "loss": 0.0292, "lr": 3e-06, "grad": 13.65, "tokens_per_s": 8810, "skipped": 2, "gib": 10.0}
+{"s": 492, "event": "train", "step": 950, "of": 1093, "loss": 0.0234, "lr": 1.7e-06, "grad": 0.02, "tokens_per_s": 8812, "skipped": 2, "gib": 10.0}
+{"s": 517, "event": "train", "step": 1000, "of": 1093, "loss": 0.0285, "lr": 8e-07, "grad": 0.32, "tokens_per_s": 8818, "skipped": 2, "gib": 10.0}
+{"s": 542, "event": "train", "step": 1050, "of": 1093, "loss": 0.0401, "lr": 8e-07, "grad": 0.0, "tokens_per_s": 8823, "skipped": 2, "gib": 10.0}
+{"s": 562, "event": "train", "step": 1093, "of": 1093, "loss": 0.0029, "lr": 8e-07, "grad": 0.01, "tokens_per_s": 8821, "skipped": 2, "gib": 10.0}
+{"s": 562, "event": "trained", "minutes": 9.0}
+{"s": 610, "event": "view done", "view": "norm", "texts": 4824}
+{"s": 610, "event": "scored", "texts": 4824, "minutes": 0.8}
+{"s": 610, "event": "END", "minutes": 10.2}

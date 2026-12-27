@@ -1,0 +1,16 @@
+"""Labels of the models from the scores of the members (report, section 4).  python src/finish.py <cuts.json> <2_test.json> <labels.json> <member folder>:<both|norm> ...
+A member folder holds scores.npz (the held-out part that sets the scale) and test_scores.npz (one score per test text, made one text at a time). A label depends only on the scores of its own text and on constants that were fixed without the test file. From the test file only the ids are read. Prints counts of texts, never labels."""
+import sys, os, json; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from rule import *
+ORDER = ['ar', 'el', 'zh', 'la']      # the language order of all programs here
+NEW = 4      # every language without training texts (report, section 6): scale = mean over the four languages, own members and own cut in cuts['unseen'] = {members: [folder names], cut: number}
+if __name__ == '__main__':
+    cuts = json.load(open(sys.argv[1])); Q = [ORDER.index(x) for x in cuts.get('quiet', [])]; assert cuts['order'] == ['Arabic', 'Ancient Greek', 'Classical Chinese', 'Latin'] and len(cuts['cuts']) == 4 and all(abs(c) < 1 for c in cuts['cuts'])
+    ids = [str(x['id']) for x in json.load(open(sys.argv[2], encoding='utf8'))]; assert len(set(ids)) == len(ids); tot = np.zeros(len(ids)); lang = None; M = sys.argv[4:]; assert M; new = cuts.get('unseen'); far = np.zeros(len(ids)); names = [os.path.basename(m.rsplit(':', 1)[0]) for m in M]; assert not new or new['members'] and set(new['members']) <= set(names) and abs(new['cut']) < 2
+    for m in M:
+        d, reads = m.rsplit(':', 1); assert reads in ('both', 'norm'); z = dict(np.load(d + '/scores.npz')); t = dict(np.load(d + '/test_scores.npz')); assert t['id'].tolist() == ids, 'other ids than the test file'
+        seen = ~z['topic_held'] & (z['fold'] == 0); assert all((seen & (z['lang'] == l) & (z['y'] == c)).sum() >= 30 for l in range(4) for c in (0, 1)), 'too few texts for the scale'
+        sc = scale(z, reads); sc[Q] = scale(z, 'quiet')[Q] if Q else sc[Q]; assert (sc[:, 1] > .5).all(), 'human and LLM texts are not apart on the held-out part'; assert set(t['script'].tolist()) <= set(ORDER) | {'sa'}, 'unknown language'; l = np.array([ORDER.index(s) if s in ORDER else NEW for s in t['script'].tolist()]); assert new or (l < NEW).all(), 'STOP: a language without training texts and no rule for it'; sc = np.vstack([sc, scale(z, reads).mean(0)]); assert lang is None or (l == lang).all(); lang = l
+        s = t['norm'] if reads == 'norm' else (t['raw'] + t['norm']) / 2; s = np.where(np.isin(l, Q), t['quiet'], s) if Q else s; assert np.isfinite(s).all(), 'a text has no score'; tot += (s - sc[l, 0]) / sc[l, 1] / len(M); far += (s - sc[NEW, 0]) / sc[NEW, 1] / len(new['members']) if new and os.path.basename(d) in new['members'] else 0; print('member', os.path.basename(d), reads, 'scale', sc.round(2).tolist())
+    C = cuts['cuts'] + [new['cut'] if new else 0]; tot = np.where(lang == NEW, far, tot)
+    json.dump({i: int(v > C[k]) for i, v, k in zip(ids, tot, lang)}, open(sys.argv[3], 'w')); np.savez_compressed(sys.argv[3].replace('.json', '') + '_scores.npz', id=ids, score=tot, lang=lang, cut=np.array(C)[lang]); print('labels for', len(ids), 'texts from', len(M), 'members')

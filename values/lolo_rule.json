@@ -1,0 +1,20 @@
+{
+ "free": "q",
+ "cut": -0.04,
+ "nested": [
+  -0.06,
+  0.1,
+  -0.16,
+  -0.08
+ ],
+ "reader": {
+  "error": 0.0,
+  "used": true,
+  "joined": false,
+  "alone": 0.5,
+  "both": [
+   1,
+   0.5
+  ]
+ }
+}

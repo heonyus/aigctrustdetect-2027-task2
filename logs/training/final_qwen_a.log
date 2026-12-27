@@ -1,0 +1,33 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{"s": 25, "event": "plan", "args": {"model": "Qwen/Qwen3-1.7B-Base", "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1", "mode": "lora", "out": "/kaggle/working/out/f_qa", "hold": "final", "hold_fold": 0, "hold_gen": 2, "hold_topic": "0,2,0,1", "view": "mix", "epochs": 1, "human_copies": 2, "lr": 0.0001, "window": 768, "texts": 16, "micro": 6144, "minutes": 38.0, "seed": 2027, "rank": 16, "gc": 0, "variety": 0, "e_max": 0, "langs": "0,1,2,3", "battery": 0, "battery_views": "", "test": "data/test/2_test.json", "quiet_langs": "", "test_known": null, "test_limit": 0, "views": "raw,norm", "test_oom": 0, "load": "", "known": "", "session": 0, "resume": "", "save_every": 60, "smoke": 0, "device": "cuda"}, "half_precision": true, "threads": 2, "human": 3800, "llm": 18999, "texts": 15200, "human_share": 0.5, "tokens": 5281072, "cut": 0.026}
+{"s": 40, "event": "out of memory, smaller pieces", "step": 0, "micro": 4300}
+{"s": 41, "event": "out of memory, smaller pieces", "step": 0, "micro": 3010}
+{"s": 56, "event": "train", "step": 5, "of": 950, "loss": 0.7534, "lr": 8.8e-06, "grad": 4.79, "tokens_per_s": 1645, "skipped": 0, "gib": 14.4}
+{"s": 194, "event": "train", "step": 50, "of": 950, "loss": 0.6978, "lr": 8.77e-05, "grad": 6.79, "tokens_per_s": 1801, "skipped": 0, "gib": 14.4}
+{"s": 338, "event": "train", "step": 100, "of": 950, "loss": 0.3621, "lr": 9.59e-05, "grad": 2.08, "tokens_per_s": 1802, "skipped": 0, "gib": 14.4}
+{"s": 497, "event": "train", "step": 150, "of": 950, "loss": 0.3762, "lr": 9.04e-05, "grad": 8.56, "tokens_per_s": 1808, "skipped": 0, "gib": 14.4}
+{"s": 652, "event": "train", "step": 200, "of": 950, "loss": 0.2511, "lr": 8.34e-05, "grad": 6.81, "tokens_per_s": 1810, "skipped": 0, "gib": 14.4}
+{"s": 802, "event": "train", "step": 250, "of": 950, "loss": 0.1927, "lr": 7.5e-05, "grad": 0.23, "tokens_per_s": 1810, "skipped": 0, "gib": 14.4}
+{"s": 954, "event": "train", "step": 300, "of": 950, "loss": 0.1862, "lr": 6.55e-05, "grad": 0.78, "tokens_per_s": 1813, "skipped": 0, "gib": 14.4}
+{"s": 1103, "event": "train", "step": 350, "of": 950, "loss": 0.126, "lr": 5.53e-05, "grad": 17.33, "tokens_per_s": 1815, "skipped": 0, "gib": 14.4}
+{"s": 1252, "event": "train", "step": 400, "of": 950, "loss": 0.1445, "lr": 4.51e-05, "grad": 0.71, "tokens_per_s": 1816, "skipped": 0, "gib": 14.4}
+{"s": 1405, "event": "train", "step": 450, "of": 950, "loss": 0.1627, "lr": 3.49e-05, "grad": 11.84, "tokens_per_s": 1817, "skipped": 0, "gib": 14.4}
+{"s": 1561, "event": "train", "step": 500, "of": 950, "loss": 0.0981, "lr": 2.49e-05, "grad": 7.06, "tokens_per_s": 1819, "skipped": 0, "gib": 14.4}
+{"s": 1708, "event": "train", "step": 550, "of": 950, "loss": 0.0747, "lr": 1.68e-05, "grad": 1.26, "tokens_per_s": 1820, "skipped": 0, "gib": 14.4}
+{"s": 1854, "event": "train", "step": 600, "of": 950, "loss": 0.1272, "lr": 1e-05, "grad": 9.92, "tokens_per_s": 1822, "skipped": 0, "gib": 14.4}
+{"s": 2014, "event": "train", "step": 650, "of": 950, "loss": 0.1066, "lr": 4.4e-06, "grad": 12.37, "tokens_per_s": 1823, "skipped": 0, "gib": 14.4}
+{"s": 2166, "event": "train", "step": 700, "of": 950, "loss": 0.0918, "lr": 2e-06, "grad": 14.16, "tokens_per_s": 1824, "skipped": 0, "gib": 14.4}
+{"s": 2320, "event": "ended by the clock", "step": 749, "of": 950}
+{"s": 2320, "event": "trained", "minutes": 38.0}
+{"s": 2389, "event": "view done", "view": "raw", "texts": 600}
+{"s": 2452, "event": "view done", "view": "norm", "texts": 600}
+{"s": 2452, "event": "scored", "texts": 600, "minutes": 2.2}
+{"s": 2834, "event": "test", "texts": 1000, "minutes": 6.4}
+{"s": 3205, "event": "test", "texts": 2000, "minutes": 12.5}
+{"s": 3418, "event": "test", "texts": 3000, "minutes": 16.1}
+{"s": 3623, "event": "test", "texts": 4000, "minutes": 19.5}
+{"s": 3819, "event": "test", "texts": 5000, "minutes": 22.8}
+{"s": 4086, "event": "test", "texts": 6000, "minutes": 27.2}
+{"s": 4350, "event": "test", "texts": 7000, "minutes": 31.6}
+{"s": 4357, "event": "test done", "texts": 7031, "minutes": 31.8}
+{"s": 4357, "event": "END", "minutes": 72.6}

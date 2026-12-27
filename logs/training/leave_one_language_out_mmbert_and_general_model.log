@@ -1,0 +1,152 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/tmp/w/src/t2.py:97: RuntimeWarning: Mean of empty slice.
+  for li in range(4): w[la == li] *= a.human_copies / w[la == li].mean()        # every language keeps its share
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+{"s": 20, "event": "plan", "args": {"model": "jhu-clsp/mmBERT-base", "revision": "c5955035435e2bf121cde7f3c8863ef52ff35d82", "mode": "full", "out": "/kaggle/working/out/m2", "hold": "check", "hold_fold": 0, "hold_gen": 4, "hold_topic": "1,2,3,2", "view": "mix", "epochs": 2.0, "human_copies": 2, "lr": 4e-05, "window": 768, "texts": 16, "micro": 8192, "minutes": 7.0, "seed": 2027, "rank": 16, "gc": 0, "variety": 0, "e_max": 60, "langs": "0,1,2,3", "battery": 0, "battery_views": "", "test": "left-out language", "quiet_langs": "", "test_known": null, "test_limit": 0, "views": "norm", "test_oom": 0, "load": "", "known": "", "session": 0, "resume": "", "save_every": 60, "smoke": 0, "device": "cuda"}, "half_precision": true, "threads": 2, "human": 1692, "llm": 6768, "texts": 13536, "human_share": 0.5, "tokens": 3365043, "cut": 0.0}
+[transformers] ModernBertModel LOAD REPORT from: jhu-clsp/mmBERT-base
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.weight    | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{"s": 66, "event": "train", "step": 5, "of": 846, "loss": 0.7025, "lr": 4e-06, "grad": 4.16, "tokens_per_s": 1925, "skipped": 0, "gib": 8.4}
+{"s": 86, "event": "train", "step": 50, "of": 846, "loss": 0.5363, "lr": 3.95e-05, "grad": 49.83, "tokens_per_s": 6678, "skipped": 0, "gib": 9.9}
+{"s": 108, "event": "train", "step": 100, "of": 846, "loss": 0.2273, "lr": 3.85e-05, "grad": 59.38, "tokens_per_s": 7593, "skipped": 0, "gib": 10.0}
+{"s": 131, "event": "train", "step": 150, "of": 846, "loss": 0.349, "lr": 3.7e-05, "grad": 39.34, "tokens_per_s": 7906, "skipped": 0, "gib": 10.0}
+{"s": 154, "event": "train", "step": 200, "of": 846, "loss": 0.218, "lr": 3.48e-05, "grad": 54.0, "tokens_per_s": 8059, "skipped": 0, "gib": 10.0}
+{"s": 177, "event": "train", "step": 250, "of": 846, "loss": 0.0992, "lr": 3.2e-05, "grad": 25.61, "tokens_per_s": 8175, "skipped": 0, "gib": 10.0}
+{"s": 200, "event": "train", "step": 300, "of": 846, "loss": 0.1215, "lr": 2.89e-05, "grad": 3.92, "tokens_per_s": 8247, "skipped": 0, "gib": 10.0}
+{"s": 223, "event": "train", "step": 350, "of": 846, "loss": 0.0816, "lr": 2.54e-05, "grad": 32.85, "tokens_per_s": 8313, "skipped": 0, "gib": 10.0}
+{"s": 247, "event": "train", "step": 400, "of": 846, "loss": 0.1066, "lr": 2.18e-05, "grad": 28.63, "tokens_per_s": 8354, "skipped": 0, "gib": 10.0}
+{"s": 269, "event": "train", "step": 450, "of": 846, "loss": 0.0887, "lr": 1.81e-05, "grad": 44.86, "tokens_per_s": 8373, "skipped": 0, "gib": 10.0}
+{"s": 292, "event": "train", "step": 500, "of": 846, "loss": 0.0168, "lr": 1.44e-05, "grad": 41.74, "tokens_per_s": 8409, "skipped": 0, "gib": 10.0}
+{"s": 316, "event": "train", "step": 550, "of": 846, "loss": 0.0321, "lr": 1.1e-05, "grad": 0.0, "tokens_per_s": 8439, "skipped": 0, "gib": 10.0}
+{"s": 338, "event": "train", "step": 600, "of": 846, "loss": 0.0706, "lr": 7.8e-06, "grad": 0.01, "tokens_per_s": 8451, "skipped": 0, "gib": 10.0}
+{"s": 362, "event": "train", "step": 650, "of": 846, "loss": 0.0309, "lr": 5.1e-06, "grad": 0.0, "tokens_per_s": 8464, "skipped": 0, "gib": 10.0}
+{"s": 385, "event": "train", "step": 700, "of": 846, "loss": 0.0332, "lr": 2.9e-06, "grad": 2.62, "tokens_per_s": 8474, "skipped": 0, "gib": 10.0}
+{"s": 407, "event": "train", "step": 750, "of": 846, "loss": 0.0332, "lr": 1.3e-06, "grad": 0.0, "tokens_per_s": 8484, "skipped": 0, "gib": 10.0}
+{"s": 431, "event": "train", "step": 800, "of": 846, "loss": 0.0252, "lr": 8e-07, "grad": 0.01, "tokens_per_s": 8490, "skipped": 0, "gib": 10.0}
+{"s": 452, "event": "train", "step": 846, "of": 846, "loss": 0.0406, "lr": 8e-07, "grad": 2.06, "tokens_per_s": 8496, "skipped": 0, "gib": 10.0}
+{"s": 452, "event": "trained", "minutes": 6.6}
+{"s": 460, "event": "view done", "view": "norm", "texts": 720}
+{"s": 460, "event": "scored", "texts": 720, "minutes": 0.1}
+{"s": 468, "event": "left-out language scored", "lang": 2, "texts": 600}
+{"s": 468, "event": "END", "minutes": 7.8}
+/tmp/w/src/t2.py:97: RuntimeWarning: Mean of empty slice.
+  for li in range(4): w[la == li] *= a.human_copies / w[la == li].mean()        # every language keeps its share
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+{"s": 16, "event": "plan", "args": {"model": "jhu-clsp/mmBERT-base", "revision": "c5955035435e2bf121cde7f3c8863ef52ff35d82", "mode": "full", "out": "/kaggle/working/out/m0", "hold": "check", "hold_fold": 0, "hold_gen": 4, "hold_topic": "1,2,3,2", "view": "mix", "epochs": 2.0, "human_copies": 2, "lr": 4e-05, "window": 768, "texts": 16, "micro": 8192, "minutes": 7.0, "seed": 2027, "rank": 16, "gc": 0, "variety": 0, "e_max": 60, "langs": "0,1,2,3", "battery": 0, "battery_views": "", "test": "left-out language", "quiet_langs": "", "test_known": null, "test_limit": 0, "views": "norm", "test_oom": 0, "load": "", "known": "", "session": 0, "resume": "", "save_every": 60, "smoke": 0, "device": "cuda"}, "half_precision": true, "threads": 2, "human": 1571, "llm": 6284, "texts": 12568, "human_share": 0.5, "tokens": 3647666, "cut": 0.0}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] ModernBertModel LOAD REPORT from: jhu-clsp/mmBERT-base
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.weight    | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{"s": 23, "event": "train", "step": 5, "of": 785, "loss": 0.7148, "lr": 4.3e-06, "grad": 5.08, "tokens_per_s": 8084, "skipped": 0, "gib": 9.1}
+{"s": 45, "event": "train", "step": 50, "of": 785, "loss": 0.5211, "lr": 3.96e-05, "grad": 48.58, "tokens_per_s": 8992, "skipped": 0, "gib": 9.7}
+{"s": 71, "event": "train", "step": 100, "of": 785, "loss": 0.2012, "lr": 3.85e-05, "grad": 11.01, "tokens_per_s": 9048, "skipped": 0, "gib": 9.9}
+{"s": 96, "event": "train", "step": 150, "of": 785, "loss": 0.1234, "lr": 3.65e-05, "grad": 0.06, "tokens_per_s": 9091, "skipped": 0, "gib": 9.9}
+{"s": 122, "event": "train", "step": 200, "of": 785, "loss": 0.1955, "lr": 3.4e-05, "grad": 34.04, "tokens_per_s": 9089, "skipped": 0, "gib": 9.9}
+{"s": 147, "event": "train", "step": 250, "of": 785, "loss": 0.1937, "lr": 3.09e-05, "grad": 15.77, "tokens_per_s": 9072, "skipped": 0, "gib": 9.9}
+{"s": 173, "event": "train", "step": 300, "of": 785, "loss": 0.0964, "lr": 2.73e-05, "grad": 0.02, "tokens_per_s": 9075, "skipped": 0, "gib": 9.9}
+{"s": 198, "event": "train", "step": 350, "of": 785, "loss": 0.0475, "lr": 2.35e-05, "grad": 0.27, "tokens_per_s": 9078, "skipped": 0, "gib": 9.9}
+{"s": 224, "event": "train", "step": 400, "of": 785, "loss": 0.0351, "lr": 1.95e-05, "grad": 2.62, "tokens_per_s": 9080, "skipped": 0, "gib": 9.9}
+{"s": 250, "event": "train", "step": 450, "of": 785, "loss": 0.0352, "lr": 1.55e-05, "grad": 0.0, "tokens_per_s": 9089, "skipped": 1, "gib": 9.9}
+{"s": 275, "event": "train", "step": 500, "of": 785, "loss": 0.0457, "lr": 1.17e-05, "grad": 1.49, "tokens_per_s": 9093, "skipped": 1, "gib": 9.9}
+{"s": 300, "event": "train", "step": 550, "of": 785, "loss": 0.048, "lr": 8.3e-06, "grad": 0.01, "tokens_per_s": 9091, "skipped": 1, "gib": 10.0}
+{"s": 326, "event": "train", "step": 600, "of": 785, "loss": 0.0128, "lr": 5.3e-06, "grad": 0.01, "tokens_per_s": 9098, "skipped": 1, "gib": 10.0}
+{"s": 352, "event": "train", "step": 650, "of": 785, "loss": 0.0342, "lr": 2.9e-06, "grad": 0.01, "tokens_per_s": 9096, "skipped": 1, "gib": 10.0}
+{"s": 377, "event": "train", "step": 700, "of": 785, "loss": 0.0031, "lr": 1.2e-06, "grad": 0.0, "tokens_per_s": 9097, "skipped": 1, "gib": 10.0}
+{"s": 402, "event": "train", "step": 750, "of": 785, "loss": 0.0047, "lr": 8e-07, "grad": 0.0, "tokens_per_s": 9098, "skipped": 1, "gib": 10.0}
+{"s": 420, "event": "train", "step": 785, "of": 785, "loss": 0.0003, "lr": 8e-07, "grad": 0.0, "tokens_per_s": 9091, "skipped": 1, "gib": 10.0}
+{"s": 420, "event": "trained", "minutes": 6.7}
+{"s": 431, "event": "view done", "view": "norm", "texts": 720}
+{"s": 431, "event": "scored", "texts": 720, "minutes": 0.2}
+{"s": 435, "event": "left-out language scored", "lang": 0, "texts": 600}
+{"s": 435, "event": "END", "minutes": 7.2}
+/tmp/w/src/t2.py:97: RuntimeWarning: Mean of empty slice.
+  for li in range(4): w[la == li] *= a.human_copies / w[la == li].mean()        # every language keeps its share
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+{"s": 16, "event": "plan", "args": {"model": "jhu-clsp/mmBERT-base", "revision": "c5955035435e2bf121cde7f3c8863ef52ff35d82", "mode": "full", "out": "/kaggle/working/out/m1", "hold": "check", "hold_fold": 0, "hold_gen": 4, "hold_topic": "1,2,3,2", "view": "mix", "epochs": 2.0, "human_copies": 2, "lr": 4e-05, "window": 768, "texts": 16, "micro": 8192, "minutes": 7.0, "seed": 2027, "rank": 16, "gc": 0, "variety": 0, "e_max": 60, "langs": "0,1,2,3", "battery": 0, "battery_views": "", "test": "left-out language", "quiet_langs": "", "test_known": null, "test_limit": 0, "views": "norm", "test_oom": 0, "load": "", "known": "", "session": 0, "resume": "", "save_every": 60, "smoke": 0, "device": "cuda"}, "half_precision": true, "threads": 2, "human": 1598, "llm": 6392, "texts": 12784, "human_share": 0.5, "tokens": 3432705, "cut": 0.0}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] ModernBertModel LOAD REPORT from: jhu-clsp/mmBERT-base
+Key               | Status     |  | 
+------------------+------------+--+-
+decoder.bias      | UNEXPECTED |  | 
+decoder.weight    | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{"s": 22, "event": "train", "step": 5, "of": 799, "loss": 0.733, "lr": 4.3e-06, "grad": 6.05, "tokens_per_s": 6841, "skipped": 0, "gib": 8.0}
+{"s": 45, "event": "train", "step": 50, "of": 799, "loss": 0.5154, "lr": 3.96e-05, "grad": 58.75, "tokens_per_s": 8649, "skipped": 0, "gib": 9.9}
+{"s": 69, "event": "train", "step": 100, "of": 799, "loss": 0.3586, "lr": 3.85e-05, "grad": 10.12, "tokens_per_s": 8722, "skipped": 0, "gib": 9.9}
+{"s": 93, "event": "train", "step": 150, "of": 799, "loss": 0.1946, "lr": 3.67e-05, "grad": 19.99, "tokens_per_s": 8761, "skipped": 0, "gib": 9.9}
+{"s": 118, "event": "train", "step": 200, "of": 799, "loss": 0.1479, "lr": 3.42e-05, "grad": 18.0, "tokens_per_s": 8784, "skipped": 1, "gib": 9.9}
+{"s": 142, "event": "train", "step": 250, "of": 799, "loss": 0.1976, "lr": 3.12e-05, "grad": 41.54, "tokens_per_s": 8781, "skipped": 1, "gib": 9.9}
+{"s": 166, "event": "train", "step": 300, "of": 799, "loss": 0.1955, "lr": 2.77e-05, "grad": 55.58, "tokens_per_s": 8776, "skipped": 1, "gib": 9.9}
+{"s": 190, "event": "train", "step": 350, "of": 799, "loss": 0.1081, "lr": 2.39e-05, "grad": 0.02, "tokens_per_s": 8782, "skipped": 1, "gib": 9.9}
+{"s": 215, "event": "train", "step": 400, "of": 799, "loss": 0.0357, "lr": 2e-05, "grad": 0.01, "tokens_per_s": 8796, "skipped": 1, "gib": 9.9}
+{"s": 239, "event": "train", "step": 450, "of": 799, "loss": 0.1023, "lr": 1.61e-05, "grad": 0.51, "tokens_per_s": 8798, "skipped": 1, "gib": 9.9}
+{"s": 263, "event": "train", "step": 500, "of": 799, "loss": 0.0547, "lr": 1.24e-05, "grad": 6.97, "tokens_per_s": 8805, "skipped": 1, "gib": 9.9}
+{"s": 288, "event": "train", "step": 550, "of": 799, "loss": 0.0488, "lr": 8.9e-06, "grad": 0.03, "tokens_per_s": 8818, "skipped": 1, "gib": 10.0}
+{"s": 312, "event": "train", "step": 600, "of": 799, "loss": 0.056, "lr": 5.9e-06, "grad": 0.01, "tokens_per_s": 8809, "skipped": 1, "gib": 10.0}
+{"s": 336, "event": "train", "step": 650, "of": 799, "loss": 0.0448, "lr": 3.4e-06, "grad": 0.15, "tokens_per_s": 8815, "skipped": 1, "gib": 10.0}
+{"s": 361, "event": "train", "step": 700, "of": 799, "loss": 0.049, "lr": 1.5e-06, "grad": 48.14, "tokens_per_s": 8814, "skipped": 1, "gib": 10.0}
+{"s": 386, "event": "train", "step": 750, "of": 799, "loss": 0.0315, "lr": 8e-07, "grad": 0.07, "tokens_per_s": 8820, "skipped": 1, "gib": 10.0}
+{"s": 409, "event": "train", "step": 799, "of": 799, "loss": 0.0266, "lr": 8e-07, "grad": 0.01, "tokens_per_s": 8814, "skipped": 1, "gib": 10.0}
+{"s": 409, "event": "trained", "minutes": 6.5}
+{"s": 418, "event": "view done", "view": "norm", "texts": 720}
+{"s": 418, "event": "scored", "texts": 720, "minutes": 0.1}
+{"s": 425, "event": "left-out language scored", "lang": 1, "texts": 600}
+{"s": 425, "event": "END", "minutes": 7.1}
+/tmp/w/src/t2.py:97: RuntimeWarning: Mean of empty slice.
+  for li in range(4): w[la == li] *= a.human_copies / w[la == li].mean()        # every language keeps its share
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+{"s": 15, "event": "plan", "args": {"model": "jhu-clsp/mmBERT-base", "revision": "c5955035435e2bf121cde7f3c8863ef52ff35d82", "mode": "full", "out": "/kaggle/working/out/m3", "hold": "check", "hold_fold": 0, "hold_gen": 4, "hold_topic": "1,2,3,2", "view": "mix", "epochs": 2.0, "human_copies": 2, "lr": 4e-05, "window": 768, "texts": 16, "micro": 8192, "minutes": 7.0, "seed": 2027, "rank": 16, "gc": 0, "variety": 0, "e_max": 60, "langs": "0,1,2,3", "battery": 0, "battery_views": "", "test": "left-out language", "quiet_langs": "", "test_known": null, "test_limit": 0, "views": "norm", "test_oom": 0, "load": "", "known": "", "session": 0, "resume": "", "save_every": 60, "smoke": 0, "device": "cuda"}, "half_precision": true, "threads": 2, "human": 1697, "llm": 6788, "texts": 13576, "human_share": 0.5, "tokens": 3756563, "cut": 0.0}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] ModernBertModel LOAD REPORT from: jhu-clsp/mmBERT-base
+Key               | Status     |  | 
+------------------+------------+--+-
+decoder.weight    | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{"s": 22, "event": "train", "step": 5, "of": 848, "loss": 0.7119, "lr": 4e-06, "grad": 3.36, "tokens_per_s": 7560, "skipped": 0, "gib": 9.5}
+{"s": 44, "event": "train", "step": 50, "of": 848, "loss": 0.5794, "lr": 3.96e-05, "grad": 51.35, "tokens_per_s": 8826, "skipped": 0, "gib": 9.7}
+{"s": 69, "event": "train", "step": 100, "of": 848, "loss": 0.3074, "lr": 3.86e-05, "grad": 9.52, "tokens_per_s": 8832, "skipped": 0, "gib": 9.9}
+{"s": 93, "event": "train", "step": 150, "of": 848, "loss": 0.2156, "lr": 3.7e-05, "grad": 26.19, "tokens_per_s": 8852, "skipped": 0, "gib": 9.9}
+{"s": 118, "event": "train", "step": 200, "of": 848, "loss": 0.2516, "lr": 3.48e-05, "grad": 0.14, "tokens_per_s": 8872, "skipped": 0, "gib": 9.9}
+{"s": 143, "event": "train", "step": 250, "of": 848, "loss": 0.1778, "lr": 3.2e-05, "grad": 45.2, "tokens_per_s": 8880, "skipped": 0, "gib": 9.9}
+{"s": 168, "event": "train", "step": 300, "of": 848, "loss": 0.1944, "lr": 2.88e-05, "grad": 19.91, "tokens_per_s": 8879, "skipped": 0, "gib": 9.9}
+{"s": 193, "event": "train", "step": 350, "of": 848, "loss": 0.1085, "lr": 2.53e-05, "grad": 43.54, "tokens_per_s": 8871, "skipped": 0, "gib": 9.9}
+{"s": 218, "event": "train", "step": 400, "of": 848, "loss": 0.1044, "lr": 2.17e-05, "grad": 0.04, "tokens_per_s": 8870, "skipped": 0, "gib": 10.0}
+{"s": 243, "event": "train", "step": 450, "of": 848, "loss": 0.0734, "lr": 1.79e-05, "grad": 25.66, "tokens_per_s": 8864, "skipped": 1, "gib": 10.0}
+{"s": 268, "event": "train", "step": 500, "of": 848, "loss": 0.0635, "lr": 1.42e-05, "grad": 40.13, "tokens_per_s": 8873, "skipped": 1, "gib": 10.0}
+{"s": 293, "event": "train", "step": 550, "of": 848, "loss": 0.056, "lr": 1.08e-05, "grad": 47.04, "tokens_per_s": 8867, "skipped": 1, "gib": 10.0}
+{"s": 317, "event": "train", "step": 600, "of": 848, "loss": 0.0433, "lr": 7.8e-06, "grad": 0.01, "tokens_per_s": 8874, "skipped": 1, "gib": 10.0}
+{"s": 342, "event": "train", "step": 650, "of": 848, "loss": 0.0504, "lr": 5e-06, "grad": 0.12, "tokens_per_s": 8873, "skipped": 1, "gib": 10.1}
+{"s": 367, "event": "train", "step": 700, "of": 848, "loss": 0.0236, "lr": 2.8e-06, "grad": 0.05, "tokens_per_s": 8877, "skipped": 1, "gib": 10.1}
+{"s": 392, "event": "train", "step": 750, "of": 848, "loss": 0.0226, "lr": 1.2e-06, "grad": 1.15, "tokens_per_s": 8886, "skipped": 1, "gib": 10.1}
+{"s": 417, "event": "train", "step": 800, "of": 848, "loss": 0.0516, "lr": 8e-07, "grad": 1.07, "tokens_per_s": 8887, "skipped": 1, "gib": 10.1}
+{"s": 439, "event": "ended by the clock", "step": 843, "of": 848}
+{"s": 439, "event": "trained", "minutes": 7.0}
+{"s": 448, "event": "view done", "view": "norm", "texts": 720}
+{"s": 448, "event": "scored", "texts": 720, "minutes": 0.1}
+{"s": 454, "event": "left-out language scored", "lang": 3, "texts": 600}
+{"s": 454, "event": "END", "minutes": 7.6}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{"event": "zero done", "texts": 2400, "minutes": 8.9}

@@ -1,0 +1,28 @@
+{
+ "system": "C",
+ "shift": 0.4,
+ "cuts": [
+  -0.12,
+  -0.06,
+  -0.13,
+  -0.02
+ ],
+ "honest_S": 0.970369996860638,
+ "order": [
+  "Arabic",
+  "Ancient Greek",
+  "Classical Chinese",
+  "Latin"
+ ],
+ "version": 2,
+ "note": "version 2: error = mean of 1 - macro-F1 at 1:1 and 1:5",
+ "quiet": [],
+ "unseen": {
+  "members": [
+   "f_qa",
+   "f_qb"
+  ],
+  "cut": -0.04,
+  "interim": false
+ }
+}

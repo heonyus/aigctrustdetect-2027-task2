@@ -1,0 +1,80 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (550 > 512). Running this sequence through the model will result in indexing errors
+{"s": 27, "event": "plan", "args": {"model": "FacebookAI/xlm-roberta-large", "revision": "c23d21b0620b635a76227c604d44e43a9f0ee389", "mode": "full", "out": "out/c1_x", "hold": "check", "hold_gen": 2, "hold_topic": "0,2,0,1", "view": "mix", "epochs": 2.0, "human_copies": 2, "lr": 1.5e-05, "window": 512, "texts": 16, "micro": 4096, "minutes": 24.0, "seed": 2027, "rank": 16, "gc": 0, "variety": 0, "test_oom": 0, "smoke": 0, "device": "cuda"}, "human": 2387, "llm": 9547, "texts": 19096, "human_share": 0.5, "tokens": 5339835, "cut": 0.006}
+[transformers] XLMRobertaModel LOAD REPORT from: FacebookAI/xlm-roberta-large
+Key                       | Status     |  | 
+--------------------------+------------+--+-
+lm_head.dense.weight      | UNEXPECTED |  | 
+lm_head.layer_norm.weight | UNEXPECTED |  | 
+lm_head.bias              | UNEXPECTED |  | 
+lm_head.layer_norm.bias   | UNEXPECTED |  | 
+lm_head.dense.bias        | UNEXPECTED |  | 
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{"s": 73, "event": "train", "step": 5, "of": 1193, "loss": 0.6974, "lr": 1.1e-06, "grad": 2.63, "tokens_per_s": 3762, "skipped": 0, "gib": 13.3}
+{"s": 113, "event": "train", "step": 50, "of": 1193, "loss": 0.6868, "lr": 1.06e-05, "grad": 12.06, "tokens_per_s": 4759, "skipped": 0, "gib": 13.3}
+{"s": 161, "event": "train", "step": 100, "of": 1193, "loss": 0.5121, "lr": 1.47e-05, "grad": 2.29, "tokens_per_s": 4620, "skipped": 0, "gib": 13.3}
+{"s": 211, "event": "train", "step": 150, "of": 1193, "loss": 0.4496, "lr": 1.44e-05, "grad": 72.7, "tokens_per_s": 4556, "skipped": 1, "gib": 13.3}
+{"s": 260, "event": "train", "step": 200, "of": 1193, "loss": 0.2599, "lr": 1.4e-05, "grad": 8.34, "tokens_per_s": 4542, "skipped": 1, "gib": 13.3}
+{"s": 312, "event": "train", "step": 250, "of": 1193, "loss": 0.3562, "lr": 1.34e-05, "grad": 33.2, "tokens_per_s": 4542, "skipped": 1, "gib": 13.3}
+{"s": 359, "event": "train", "step": 300, "of": 1193, "loss": 0.2545, "lr": 1.28e-05, "grad": 4.73, "tokens_per_s": 4532, "skipped": 1, "gib": 13.3}
+{"s": 409, "event": "train", "step": 350, "of": 1193, "loss": 0.246, "lr": 1.2e-05, "grad": 8.79, "tokens_per_s": 4536, "skipped": 1, "gib": 13.3}
+{"s": 458, "event": "train", "step": 400, "of": 1193, "loss": 0.2128, "lr": 1.12e-05, "grad": 109.19, "tokens_per_s": 4533, "skipped": 1, "gib": 13.3}
+{"s": 509, "event": "train", "step": 450, "of": 1193, "loss": 0.278, "lr": 1.03e-05, "grad": 0.59, "tokens_per_s": 4530, "skipped": 1, "gib": 13.3}
+{"s": 556, "event": "train", "step": 500, "of": 1193, "loss": 0.1644, "lr": 9.4e-06, "grad": 15.89, "tokens_per_s": 4530, "skipped": 1, "gib": 13.3}
+{"s": 605, "event": "train", "step": 550, "of": 1193, "loss": 0.1275, "lr": 8.4e-06, "grad": 0.19, "tokens_per_s": 4535, "skipped": 1, "gib": 13.3}
+{"s": 655, "event": "train", "step": 600, "of": 1193, "loss": 0.154, "lr": 7.5e-06, "grad": 34.94, "tokens_per_s": 4545, "skipped": 2, "gib": 13.3}
+{"s": 703, "event": "train", "step": 650, "of": 1193, "loss": 0.1547, "lr": 6.5e-06, "grad": 75.72, "tokens_per_s": 4550, "skipped": 2, "gib": 13.3}
+{"s": 752, "event": "train", "step": 700, "of": 1193, "loss": 0.1643, "lr": 5.5e-06, "grad": 0.21, "tokens_per_s": 4558, "skipped": 2, "gib": 13.3}
+{"s": 800, "event": "train", "step": 750, "of": 1193, "loss": 0.1516, "lr": 4.6e-06, "grad": 5.73, "tokens_per_s": 4565, "skipped": 2, "gib": 13.3}
+{"s": 847, "event": "train", "step": 800, "of": 1193, "loss": 0.0852, "lr": 3.7e-06, "grad": 0.35, "tokens_per_s": 4572, "skipped": 2, "gib": 13.3}
+{"s": 895, "event": "train", "step": 850, "of": 1193, "loss": 0.1127, "lr": 2.9e-06, "grad": 0.03, "tokens_per_s": 4578, "skipped": 2, "gib": 13.3}
+{"s": 942, "event": "train", "step": 900, "of": 1193, "loss": 0.1032, "lr": 2.1e-06, "grad": 0.72, "tokens_per_s": 4583, "skipped": 2, "gib": 13.3}
+{"s": 990, "event": "train", "step": 950, "of": 1193, "loss": 0.09, "lr": 1.5e-06, "grad": 29.77, "tokens_per_s": 4591, "skipped": 2, "gib": 13.3}
+{"s": 1036, "event": "train", "step": 1000, "of": 1193, "loss": 0.1019, "lr": 1e-06, "grad": 0.19, "tokens_per_s": 4593, "skipped": 2, "gib": 13.3}
+{"s": 1084, "event": "train", "step": 1050, "of": 1193, "loss": 0.0648, "lr": 5e-07, "grad": 0.26, "tokens_per_s": 4598, "skipped": 2, "gib": 13.3}
+{"s": 1134, "event": "train", "step": 1100, "of": 1193, "loss": 0.0429, "lr": 3e-07, "grad": 0.03, "tokens_per_s": 4602, "skipped": 2, "gib": 13.3}
+{"s": 1182, "event": "train", "step": 1150, "of": 1193, "loss": 0.0776, "lr": 3e-07, "grad": 0.24, "tokens_per_s": 4607, "skipped": 2, "gib": 13.3}
+{"s": 1224, "event": "train", "step": 1193, "of": 1193, "loss": 0.0646, "lr": 3e-07, "grad": 0.17, "tokens_per_s": 4609, "skipped": 2, "gib": 13.3}
+{"s": 1224, "event": "trained", "minutes": 19.3}
+{"s": 1479, "event": "scored", "texts": 4839, "minutes": 4.2}
+{"s": 1479, "event": "END", "minutes": 24.6}
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{"s": 21, "event": "plan", "args": {"model": "jhu-clsp/mmBERT-base", "revision": "c5955035435e2bf121cde7f3c8863ef52ff35d82", "mode": "full", "out": "out/c1_m", "hold": "check", "hold_gen": 2, "hold_topic": "0,2,0,1", "view": "mix", "epochs": 2.0, "human_copies": 2, "lr": 4e-05, "window": 768, "texts": 16, "micro": 8192, "minutes": 18.0, "seed": 2027, "rank": 16, "gc": 0, "variety": 0, "test_oom": 0, "smoke": 0, "device": "cuda"}, "human": 2387, "llm": 9547, "texts": 19096, "human_share": 0.5, "tokens": 5233425, "cut": 0.0}
+[transformers] ModernBertModel LOAD REPORT from: jhu-clsp/mmBERT-base
+Key               | Status     |  | 
+------------------+------------+--+-
+decoder.weight    | UNEXPECTED |  | 
+head.norm.weight  | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{"s": 37, "event": "train", "step": 5, "of": 1193, "loss": 0.7581, "lr": 2.8e-06, "grad": 5.15, "tokens_per_s": 6294, "skipped": 0, "gib": 9.1}
+{"s": 59, "event": "train", "step": 50, "of": 1193, "loss": 0.6155, "lr": 2.82e-05, "grad": 17.3, "tokens_per_s": 8396, "skipped": 0, "gib": 9.5}
+{"s": 83, "event": "train", "step": 100, "of": 1193, "loss": 0.3202, "lr": 3.93e-05, "grad": 25.91, "tokens_per_s": 8535, "skipped": 0, "gib": 9.7}
+{"s": 109, "event": "train", "step": 150, "of": 1193, "loss": 0.3145, "lr": 3.85e-05, "grad": 20.35, "tokens_per_s": 8573, "skipped": 0, "gib": 9.7}
+{"s": 134, "event": "train", "step": 200, "of": 1193, "loss": 0.2282, "lr": 3.73e-05, "grad": 41.55, "tokens_per_s": 8568, "skipped": 0, "gib": 9.8}
+{"s": 160, "event": "train", "step": 250, "of": 1193, "loss": 0.2721, "lr": 3.59e-05, "grad": 8.37, "tokens_per_s": 8595, "skipped": 0, "gib": 9.8}
+{"s": 185, "event": "train", "step": 300, "of": 1193, "loss": 0.1785, "lr": 3.41e-05, "grad": 26.09, "tokens_per_s": 8563, "skipped": 0, "gib": 10.0}
+{"s": 211, "event": "train", "step": 350, "of": 1193, "loss": 0.2027, "lr": 3.21e-05, "grad": 11.83, "tokens_per_s": 8562, "skipped": 0, "gib": 10.0}
+{"s": 237, "event": "train", "step": 400, "of": 1193, "loss": 0.1972, "lr": 2.99e-05, "grad": 25.35, "tokens_per_s": 8553, "skipped": 0, "gib": 10.0}
+{"s": 263, "event": "train", "step": 450, "of": 1193, "loss": 0.1419, "lr": 2.76e-05, "grad": 13.2, "tokens_per_s": 8552, "skipped": 0, "gib": 10.0}
+{"s": 288, "event": "train", "step": 500, "of": 1193, "loss": 0.1347, "lr": 2.51e-05, "grad": 3.78, "tokens_per_s": 8537, "skipped": 0, "gib": 10.0}
+{"s": 314, "event": "train", "step": 550, "of": 1193, "loss": 0.1124, "lr": 2.25e-05, "grad": 0.27, "tokens_per_s": 8528, "skipped": 0, "gib": 10.0}
+{"s": 340, "event": "train", "step": 600, "of": 1193, "loss": 0.133, "lr": 1.99e-05, "grad": 1.99, "tokens_per_s": 8528, "skipped": 0, "gib": 10.0}
+{"s": 366, "event": "train", "step": 650, "of": 1193, "loss": 0.1445, "lr": 1.72e-05, "grad": 4.22, "tokens_per_s": 8511, "skipped": 0, "gib": 10.0}
+{"s": 393, "event": "train", "step": 700, "of": 1193, "loss": 0.0344, "lr": 1.47e-05, "grad": 0.14, "tokens_per_s": 8511, "skipped": 0, "gib": 10.0}
+{"s": 419, "event": "train", "step": 750, "of": 1193, "loss": 0.0917, "lr": 1.22e-05, "grad": 2.01, "tokens_per_s": 8504, "skipped": 0, "gib": 10.0}
+{"s": 445, "event": "train", "step": 800, "of": 1193, "loss": 0.0673, "lr": 9.8e-06, "grad": 9.36, "tokens_per_s": 8498, "skipped": 0, "gib": 10.0}
+{"s": 471, "event": "train", "step": 850, "of": 1193, "loss": 0.057, "lr": 7.7e-06, "grad": 0.06, "tokens_per_s": 8493, "skipped": 0, "gib": 10.0}
+{"s": 497, "event": "train", "step": 900, "of": 1193, "loss": 0.0651, "lr": 5.7e-06, "grad": 0.03, "tokens_per_s": 8486, "skipped": 0, "gib": 10.0}
+{"s": 523, "event": "train", "step": 950, "of": 1193, "loss": 0.0587, "lr": 4e-06, "grad": 0.03, "tokens_per_s": 8483, "skipped": 0, "gib": 10.0}
+{"s": 548, "event": "train", "step": 1000, "of": 1193, "loss": 0.065, "lr": 2.6e-06, "grad": 0.47, "tokens_per_s": 8480, "skipped": 0, "gib": 10.0}
+{"s": 574, "event": "train", "step": 1050, "of": 1193, "loss": 0.0623, "lr": 1.4e-06, "grad": 0.02, "tokens_per_s": 8476, "skipped": 0, "gib": 10.0}
+{"s": 601, "event": "train", "step": 1100, "of": 1193, "loss": 0.053, "lr": 8e-07, "grad": 0.01, "tokens_per_s": 8477, "skipped": 0, "gib": 10.0}
+{"s": 627, "event": "train", "step": 1150, "of": 1193, "loss": 0.0529, "lr": 8e-07, "grad": 0.02, "tokens_per_s": 8475, "skipped": 0, "gib": 10.0}
+{"s": 650, "event": "train", "step": 1193, "of": 1193, "loss": 0.0422, "lr": 8e-07, "grad": 0.09, "tokens_per_s": 8472, "skipped": 0, "gib": 10.0}
+{"s": 650, "event": "trained", "minutes": 10.3}
+{"s": 814, "event": "scored", "texts": 4839, "minutes": 2.7}
+{"s": 814, "event": "END", "minutes": 13.6}

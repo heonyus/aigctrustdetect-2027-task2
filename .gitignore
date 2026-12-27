@@ -1,0 +1,6 @@
+data/
+work/
+weights/
+__pycache__/
+*.pt
+.DS_Store

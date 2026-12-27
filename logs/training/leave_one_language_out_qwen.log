@@ -1,0 +1,72 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+/tmp/w/src/t2.py:97: RuntimeWarning: Mean of empty slice.
+  for li in range(4): w[la == li] *= a.human_copies / w[la == li].mean()        # every language keeps its share
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+{"s": 18, "event": "plan", "args": {"model": "Qwen/Qwen3-1.7B-Base", "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1", "mode": "lora", "out": "/kaggle/working/out/q2", "hold": "check", "hold_fold": 0, "hold_gen": 4, "hold_topic": "1,2,3,2", "view": "mix", "epochs": 1, "human_copies": 2, "lr": 0.0001, "window": 768, "texts": 16, "micro": 6144, "minutes": 8.0, "seed": 2027, "rank": 16, "gc": 0, "variety": 0, "e_max": 60, "langs": "0,1,2,3", "battery": 0, "battery_views": "", "test": "left-out language", "quiet_langs": "", "test_known": null, "test_limit": 0, "views": "raw,norm", "test_oom": 0, "load": "", "known": "", "session": 0, "resume": "", "save_every": 60, "smoke": 0, "device": "cuda"}, "half_precision": true, "threads": 2, "human": 1692, "llm": 6768, "texts": 6768, "human_share": 0.5, "tokens": 2383752, "cut": 0.028}
+{"s": 64, "event": "out of memory, smaller pieces", "step": 0, "micro": 4300}
+{"s": 71, "event": "out of memory, smaller pieces", "step": 1, "micro": 3010}
+{"s": 87, "event": "train", "step": 5, "of": 423, "loss": 0.7123, "lr": 2e-05, "grad": 3.22, "tokens_per_s": 1494, "skipped": 0, "gib": 14.4}
+{"s": 212, "event": "train", "step": 50, "of": 423, "loss": 0.6746, "lr": 7.74e-05, "grad": 7.5, "tokens_per_s": 1825, "skipped": 0, "gib": 14.4}
+{"s": 363, "event": "train", "step": 100, "of": 423, "loss": 0.4701, "lr": 2.98e-05, "grad": 11.09, "tokens_per_s": 1846, "skipped": 0, "gib": 14.4}
+{"s": 510, "event": "train", "step": 150, "of": 423, "loss": 0.1615, "lr": 2e-06, "grad": 1.47, "tokens_per_s": 1852, "skipped": 0, "gib": 14.4}
+{"s": 542, "event": "ended by the clock", "step": 160, "of": 423}
+{"s": 542, "event": "trained", "minutes": 8.1}
+{"s": 619, "event": "view done", "view": "raw", "texts": 720}
+{"s": 686, "event": "view done", "view": "norm", "texts": 720}
+{"s": 686, "event": "scored", "texts": 720, "minutes": 2.4}
+{"s": 799, "event": "left-out language scored", "lang": 2, "texts": 600}
+{"s": 799, "event": "END", "minutes": 13.3}
+/tmp/w/src/t2.py:97: RuntimeWarning: Mean of empty slice.
+  for li in range(4): w[la == li] *= a.human_copies / w[la == li].mean()        # every language keeps its share
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+{"s": 15, "event": "plan", "args": {"model": "Qwen/Qwen3-1.7B-Base", "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1", "mode": "lora", "out": "/kaggle/working/out/q0", "hold": "check", "hold_fold": 0, "hold_gen": 4, "hold_topic": "1,2,3,2", "view": "mix", "epochs": 1, "human_copies": 2, "lr": 0.0001, "window": 768, "texts": 16, "micro": 6144, "minutes": 8.0, "seed": 2027, "rank": 16, "gc": 0, "variety": 0, "e_max": 60, "langs": "0,1,2,3", "battery": 0, "battery_views": "", "test": "left-out language", "quiet_langs": "", "test_known": null, "test_limit": 0, "views": "raw,norm", "test_oom": 0, "load": "", "known": "", "session": 0, "resume": "", "save_every": 60, "smoke": 0, "device": "cuda"}, "half_precision": true, "threads": 2, "human": 1571, "llm": 6284, "texts": 6284, "human_share": 0.5, "tokens": 2434002, "cut": 0.031}
+{"s": 22, "event": "out of memory, smaller pieces", "step": 0, "micro": 4300}
+{"s": 27, "event": "out of memory, smaller pieces", "step": 1, "micro": 3010}
+{"s": 38, "event": "train", "step": 5, "of": 392, "loss": 0.7245, "lr": 2.17e-05, "grad": 3.55, "tokens_per_s": 1644, "skipped": 0, "gib": 14.4}
+{"s": 187, "event": "train", "step": 50, "of": 392, "loss": 0.61, "lr": 7.43e-05, "grad": 7.52, "tokens_per_s": 1890, "skipped": 0, "gib": 14.4}
+{"s": 348, "event": "train", "step": 100, "of": 392, "loss": 0.2506, "lr": 2.35e-05, "grad": 8.22, "tokens_per_s": 1887, "skipped": 0, "gib": 14.4}
+{"s": 501, "event": "ended by the clock", "step": 147, "of": 392}
+{"s": 501, "event": "trained", "minutes": 8.0}
+{"s": 580, "event": "view done", "view": "raw", "texts": 720}
+{"s": 657, "event": "view done", "view": "norm", "texts": 720}
+{"s": 657, "event": "scored", "texts": 720, "minutes": 2.6}
+{"s": 742, "event": "left-out language scored", "lang": 0, "texts": 600}
+{"s": 742, "event": "END", "minutes": 12.4}
+/tmp/w/src/t2.py:97: RuntimeWarning: Mean of empty slice.
+  for li in range(4): w[la == li] *= a.human_copies / w[la == li].mean()        # every language keeps its share
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+{"s": 15, "event": "plan", "args": {"model": "Qwen/Qwen3-1.7B-Base", "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1", "mode": "lora", "out": "/kaggle/working/out/q1", "hold": "check", "hold_fold": 0, "hold_gen": 4, "hold_topic": "1,2,3,2", "view": "mix", "epochs": 1, "human_copies": 2, "lr": 0.0001, "window": 768, "texts": 16, "micro": 6144, "minutes": 8.0, "seed": 2027, "rank": 16, "gc": 0, "variety": 0, "e_max": 60, "langs": "0,1,2,3", "battery": 0, "battery_views": "", "test": "left-out language", "quiet_langs": "", "test_known": null, "test_limit": 0, "views": "raw,norm", "test_oom": 0, "load": "", "known": "", "session": 0, "resume": "", "save_every": 60, "smoke": 0, "device": "cuda"}, "half_precision": true, "threads": 2, "human": 1598, "llm": 6392, "texts": 6392, "human_share": 0.5, "tokens": 1842353, "cut": 0.0}
+{"s": 24, "event": "out of memory, smaller pieces", "step": 2, "micro": 4300}
+{"s": 25, "event": "out of memory, smaller pieces", "step": 2, "micro": 3010}
+{"s": 35, "event": "train", "step": 5, "of": 399, "loss": 0.7539, "lr": 2.17e-05, "grad": 10.01, "tokens_per_s": 1618, "skipped": 0, "gib": 14.4}
+{"s": 140, "event": "train", "step": 50, "of": 399, "loss": 0.6467, "lr": 8.59e-05, "grad": 9.7, "tokens_per_s": 1911, "skipped": 0, "gib": 14.4}
+{"s": 264, "event": "train", "step": 100, "of": 399, "loss": 0.4084, "lr": 5e-05, "grad": 23.27, "tokens_per_s": 1904, "skipped": 0, "gib": 14.4}
+{"s": 390, "event": "train", "step": 150, "of": 399, "loss": 0.1786, "lr": 1.31e-05, "grad": 10.17, "tokens_per_s": 1901, "skipped": 0, "gib": 14.4}
+{"s": 501, "event": "ended by the clock", "step": 197, "of": 399}
+{"s": 501, "event": "trained", "minutes": 8.0}
+{"s": 567, "event": "view done", "view": "raw", "texts": 720}
+{"s": 621, "event": "view done", "view": "norm", "texts": 720}
+{"s": 621, "event": "scored", "texts": 720, "minutes": 2.0}
+{"s": 801, "event": "left-out language scored", "lang": 1, "texts": 600}
+{"s": 801, "event": "END", "minutes": 13.4}
+/tmp/w/src/t2.py:97: RuntimeWarning: Mean of empty slice.
+  for li in range(4): w[la == li] *= a.human_copies / w[la == li].mean()        # every language keeps its share
+/usr/local/lib/python3.13/dist-packages/numpy/_core/_methods.py:147: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+{"s": 14, "event": "plan", "args": {"model": "Qwen/Qwen3-1.7B-Base", "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1", "mode": "lora", "out": "/kaggle/working/out/q3", "hold": "check", "hold_fold": 0, "hold_gen": 4, "hold_topic": "1,2,3,2", "view": "mix", "epochs": 1, "human_copies": 2, "lr": 0.0001, "window": 768, "texts": 16, "micro": 6144, "minutes": 8.0, "seed": 2027, "rank": 16, "gc": 0, "variety": 0, "e_max": 60, "langs": "0,1,2,3", "battery": 0, "battery_views": "", "test": "left-out language", "quiet_langs": "", "test_known": null, "test_limit": 0, "views": "raw,norm", "test_oom": 0, "load": "", "known": "", "session": 0, "resume": "", "save_every": 60, "smoke": 0, "device": "cuda"}, "half_precision": true, "threads": 2, "human": 1697, "llm": 6788, "texts": 6788, "human_share": 0.5, "tokens": 2496071, "cut": 0.032}
+{"s": 23, "event": "out of memory, smaller pieces", "step": 1, "micro": 4300}
+{"s": 28, "event": "out of memory, smaller pieces", "step": 2, "micro": 3010}
+{"s": 36, "event": "train", "step": 5, "of": 424, "loss": 0.7452, "lr": 2e-05, "grad": 21.62, "tokens_per_s": 1463, "skipped": 0, "gib": 14.4}
+{"s": 175, "event": "train", "step": 50, "of": 424, "loss": 0.6712, "lr": 7.66e-05, "grad": 26.12, "tokens_per_s": 1829, "skipped": 0, "gib": 14.4}
+{"s": 337, "event": "train", "step": 100, "of": 424, "loss": 0.3821, "lr": 2.67e-05, "grad": 0.92, "tokens_per_s": 1852, "skipped": 0, "gib": 14.4}
+{"s": 499, "event": "train", "step": 150, "of": 424, "loss": 0.1518, "lr": 2e-06, "grad": 9.9, "tokens_per_s": 1862, "skipped": 0, "gib": 14.4}
+{"s": 500, "event": "ended by the clock", "step": 151, "of": 424}
+{"s": 500, "event": "trained", "minutes": 8.0}
+{"s": 582, "event": "view done", "view": "raw", "texts": 720}
+{"s": 652, "event": "view done", "view": "norm", "texts": 720}
+{"s": 652, "event": "scored", "texts": 720, "minutes": 2.5}
+{"s": 747, "event": "left-out language scored", "lang": 3, "texts": 600}
+{"s": 747, "event": "END", "minutes": 12.4}

@@ -1,0 +1,24 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{"s": 24, "event": "plan", "args": {"model": "jhu-clsp/mmBERT-base", "revision": "c5955035435e2bf121cde7f3c8863ef52ff35d82", "mode": "full", "out": "/kaggle/working/out/t_mb", "hold": "final", "hold_fold": 0, "hold_gen": 2, "hold_topic": "0,2,0,1", "view": "mix", "epochs": 1, "human_copies": 2, "lr": 0.0001, "window": 768, "texts": 16, "micro": 4096, "minutes": 35, "seed": 2027, "rank": 16, "gc": 0, "variety": 1, "e_max": 0, "langs": "0,1,2,3", "battery": 0, "battery_views": "", "test": "data/test/2_test.json", "quiet_langs": "", "test_known": null, "test_limit": 0, "views": "norm", "test_oom": 0, "load": "/kaggle/input/notebooks/[account blanked]/passage-steps-l/out/f_mb/weights.pt", "known": "", "session": 0, "resume": "", "save_every": 60, "smoke": 0, "device": "cpu"}, "half_precision": false, "threads": 2, "human": 3800, "llm": 18999, "texts": 15194, "human_share": 0.5, "tokens": 3902303, "cut": 0.0}
+[transformers] ModernBertModel LOAD REPORT from: jhu-clsp/mmBERT-base
+Key               | Status     |  | 
+------------------+------------+--+-
+head.norm.weight  | UNEXPECTED |  | 
+decoder.weight    | UNEXPECTED |  | 
+decoder.bias      | UNEXPECTED |  | 
+head.dense.weight | UNEXPECTED |  | 
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+{"s": 55, "event": "weights loaded", "tensors": 138}
+{"s": 55, "event": "trained", "minutes": 0.0}
+{"s": 628, "event": "view done", "view": "norm", "texts": 600}
+{"s": 628, "event": "scored", "texts": 600, "minutes": 9.5}
+{"s": 1725, "event": "test", "texts": 1000, "minutes": 18.3}
+{"s": 2817, "event": "test", "texts": 2000, "minutes": 36.5}
+{"s": 3786, "event": "test", "texts": 3000, "minutes": 52.6}
+{"s": 4545, "event": "test", "texts": 4000, "minutes": 65.3}
+{"s": 4996, "event": "test", "texts": 5000, "minutes": 72.8}
+{"s": 5625, "event": "test", "texts": 6000, "minutes": 83.3}
+{"s": 6398, "event": "test", "texts": 7000, "minutes": 96.2}
+{"s": 6422, "event": "test done", "texts": 7031, "minutes": 96.6}
+{"s": 6422, "event": "END", "minutes": 107.0}

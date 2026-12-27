@@ -1,0 +1,19 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{"s": 22, "event": "plan", "args": {"model": "Qwen/Qwen3-1.7B-Base", "revision": "ea980cb0a6c2ae4b936e82123acc929f1cec04c1", "mode": "lora", "out": "out/c1_q", "hold": "check", "hold_gen": 2, "hold_topic": "0,2,0,1", "view": "mix", "epochs": 1, "human_copies": 2, "lr": 0.0001, "window": 768, "texts": 16, "micro": 6144, "minutes": 40.0, "seed": 2027, "rank": 16, "gc": 1, "variety": 0, "test_oom": 0, "smoke": 0, "device": "cuda"}, "human": 2387, "llm": 9547, "texts": 9548, "human_share": 0.5, "tokens": 3299985, "cut": 0.026}
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py:3207: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+{"s": 87, "event": "train", "step": 5, "of": 596, "loss": 0.7077, "lr": 1.43e-05, "grad": 17.4, "tokens_per_s": 1319, "skipped": 0, "gib": 5.0}
+{"s": 283, "event": "train", "step": 50, "of": 596, "loss": 0.6773, "lr": 9.81e-05, "grad": 9.8, "tokens_per_s": 1241, "skipped": 0, "gib": 5.1}
+{"s": 515, "event": "train", "step": 100, "of": 596, "loss": 0.3991, "lr": 9.18e-05, "grad": 12.08, "tokens_per_s": 1220, "skipped": 0, "gib": 5.1}
+{"s": 742, "event": "train", "step": 150, "of": 596, "loss": 0.2673, "lr": 8.2e-05, "grad": 6.09, "tokens_per_s": 1216, "skipped": 0, "gib": 5.1}
+{"s": 964, "event": "train", "step": 200, "of": 596, "loss": 0.1973, "lr": 6.99e-05, "grad": 11.16, "tokens_per_s": 1216, "skipped": 0, "gib": 5.1}
+{"s": 1185, "event": "train", "step": 250, "of": 596, "loss": 0.1186, "lr": 5.55e-05, "grad": 36.95, "tokens_per_s": 1216, "skipped": 0, "gib": 5.1}
+{"s": 1420, "event": "train", "step": 300, "of": 596, "loss": 0.2096, "lr": 4.04e-05, "grad": 0.29, "tokens_per_s": 1215, "skipped": 0, "gib": 5.1}
+{"s": 1647, "event": "train", "step": 350, "of": 596, "loss": 0.1243, "lr": 2.66e-05, "grad": 12.23, "tokens_per_s": 1215, "skipped": 0, "gib": 5.1}
+{"s": 1879, "event": "train", "step": 400, "of": 596, "loss": 0.1141, "lr": 1.43e-05, "grad": 13.28, "tokens_per_s": 1216, "skipped": 0, "gib": 5.1}
+{"s": 2111, "event": "train", "step": 450, "of": 596, "loss": 0.0907, "lr": 5.4e-06, "grad": 1.14, "tokens_per_s": 1216, "skipped": 0, "gib": 5.1}
+{"s": 2336, "event": "train", "step": 500, "of": 596, "loss": 0.1004, "lr": 2e-06, "grad": 9.53, "tokens_per_s": 1217, "skipped": 0, "gib": 5.1}
+{"s": 2468, "event": "ended by the clock", "step": 530, "of": 596}
+{"s": 2468, "event": "trained", "minutes": 40.0}
+{"s": 4066, "event": "scored", "texts": 4839, "minutes": 26.6}
+{"s": 4066, "event": "END", "minutes": 67.8}

@@ -1,0 +1,8 @@
+# rebuilding the submitted file, choices, checks of the log
+numpy
+scikit-learn
+# training and scoring of the four classifiers; transformers was pinned in our runs, huggingface-hub came with it.
+# PyTorch was the one of the notebook image, most likely 2.11.0 (not printed in these logs)
+torch
+transformers==5.27.1
+huggingface-hub==2.8.0

@@ -1,0 +1,110 @@
+25 Dec 23:49:12 chain starts
+25 Dec 23:49:14 wide texts 94 | answered before 5 | closed 0 | to ask 89
+25 Dec 23:49:17 unseen texts 1943 | answered before 0 | closed 0 | to ask 1943
+25 Dec 23:55:27 unseen calls 100 {'answered': 100} | 16.2 a minute | left 1843 | free memory 32%, width 2
+25 Dec 23:55:32 wide ended: all asked | {'answered': 89} | with an answer 94 of 94 | still open 0 | 14.2 calls a minute
+25 Dec 23:55:32 wide exit 0
+25 Dec 23:55:34 check on the 94 training texts far from the cut:
+answers 94 of 94 | repaired: Chinese 0.70 of 30, others 1.00 of 18 | spoiled: human 0.000, LLM 0.000 of 23 each
+c1 error with the reader in the zone 0.0032, everywhere 0.0000 | by language [0.0071, 0.001, 0.0, 0.0047] -> [0.0, 0.0, 0.0, 0.0]
+c2 error with the reader in the zone 0.0144, everywhere 0.0047 | by language [0.0099, 0.0, 0.0449, 0.0026] -> [0.0, 0.0, 0.0189, 0.0]
+mean 0.0088 -> 0.0024 (-73%): PASSED
+
+25 Dec 23:58:34 unseen calls 200 {'answered': 200} | 21.5 a minute | left 1743 | free memory 52%, width 4
+26 Dec 00:01:44 unseen calls 300 {'answered': 300} | 24.1 a minute | left 1643 | free memory 38%, width 4
+26 Dec 00:04:45 unseen calls 400 {'answered': 400} | 25.9 a minute | left 1543 | free memory 35%, width 4
+26 Dec 00:07:43 unseen calls 500 {'answered': 500} | 27.1 a minute | left 1443 | free memory 34%, width 4
+26 Dec 00:10:39 unseen calls 600 {'answered': 600} | 28.1 a minute | left 1343 | free memory 39%, width 4
+26 Dec 00:13:38 unseen calls 700 {'answered': 700} | 28.7 a minute | left 1243 | free memory 43%, width 4
+26 Dec 00:16:28 unseen calls 800 {'answered': 800} | 29.4 a minute | left 1143 | free memory 36%, width 4
+26 Dec 00:19:08 unseen calls 900 {'answered': 900} | 30.1 a minute | left 1043 | free memory 39%, width 4
+26 Dec 00:21:55 unseen calls 1000 {'answered': 1000} | 30.6 a minute | left 943 | free memory 44%, width 4
+26 Dec 00:24:48 unseen calls 1100 {'answered': 1100} | 31.0 a minute | left 843 | free memory 72%, width 4
+26 Dec 00:27:31 unseen calls 1200 {'answered': 1200} | 31.4 a minute | left 743 | free memory 54%, width 4
+26 Dec 00:30:21 unseen calls 1300 {'answered': 1300} | 31.7 a minute | left 643 | free memory 47%, width 4
+26 Dec 00:33:10 unseen calls 1400 {'answered': 1400} | 31.9 a minute | left 543 | free memory 40%, width 4
+26 Dec 00:35:48 unseen calls 1500 {'answered': 1500} | 32.2 a minute | left 443 | free memory 46%, width 4
+26 Dec 00:38:32 unseen calls 1600 {'answered': 1600} | 32.5 a minute | left 343 | free memory 49%, width 4
+26 Dec 00:41:14 unseen calls 1700 {'answered': 1700} | 32.7 a minute | left 243 | free memory 50%, width 4
+26 Dec 00:43:59 unseen calls 1800 {'answered': 1800} | 32.9 a minute | left 143 | free memory 47%, width 4
+26 Dec 00:47:00 unseen calls 1900 {'answered': 1900} | 32.9 a minute | left 43 | free memory 45%, width 4
+26 Dec 00:48:21 unseen ended: all asked | {'answered': 1943} | with an answer 1943 of 1943 | still open 0 | 32.9 calls a minute
+26 Dec 00:48:21 unseen exit 0
+26 Dec 00:48:23 zone texts 1360 | answered before 0 | closed 0 | to ask 1360
+26 Dec 00:51:53 zone calls 100 {'answered': 100} | 28.6 a minute | left 1260 | free memory 55%, width 4
+26 Dec 00:55:09 zone calls 200 {'answered': 200} | 29.5 a minute | left 1160 | free memory 51%, width 4
+26 Dec 00:56:31 zone STOPS: usage limit near or reached
+26 Dec 00:56:46 zone ended: usage limit near or reached | {'answered': 241} | with an answer 241 of 1360 | still open 1119 | 28.7 calls a minute
+26 Dec 00:56:46 zone exit 3
+26 Dec 00:56:46 zone goes on at 26 Dec 02:52
+26 Dec 02:52:11 zone texts 1360 | answered before 241 | closed 0 | to ask 1119
+26 Dec 02:55:39 zone calls 100 {'answered': 100} | 28.9 a minute | left 1019 | free memory 79%, width 4
+26 Dec 02:58:58 zone calls 200 {'answered': 200} | 29.5 a minute | left 919 | free memory 82%, width 4
+26 Dec 03:02:22 zone calls 300 {'answered': 300} | 29.4 a minute | left 819 | free memory 62%, width 4
+26 Dec 03:05:37 zone calls 400 {'answered': 400} | 29.8 a minute | left 719 | free memory 60%, width 4
+26 Dec 03:08:55 zone calls 500 {'answered': 500} | 29.9 a minute | left 619 | free memory 58%, width 4
+26 Dec 03:12:16 zone calls 600 {'answered': 600} | 29.9 a minute | left 519 | free memory 77%, width 4
+26 Dec 03:15:32 zone calls 700 {'answered': 700} | 30.0 a minute | left 419 | free memory 80%, width 4
+26 Dec 03:18:56 zone calls 800 {'answered': 800} | 29.9 a minute | left 319 | free memory 81%, width 4
+26 Dec 03:22:10 zone calls 900 {'answered': 900} | 30.0 a minute | left 219 | free memory 82%, width 4
+26 Dec 03:25:32 zone calls 1000 {'answered': 1000} | 30.0 a minute | left 119 | free memory 68%, width 4
+26 Dec 03:28:51 zone calls 1100 {'answered': 1100} | 30.0 a minute | left 19 | free memory 69%, width 4
+26 Dec 03:29:31 zone ended: all asked | {'answered': 1119} | with an answer 1360 of 1360 | still open 0 | 30.0 calls a minute
+26 Dec 03:29:32 zone exit 0
+26 Dec 03:29:34 rest texts 3728 | answered before 0 | closed 0 | to ask 3728
+26 Dec 03:32:55 rest calls 100 {'answered': 100} | 29.9 a minute | left 3628 | free memory 78%, width 4
+26 Dec 03:36:16 rest calls 200 {'answered': 200} | 29.8 a minute | left 3528 | free memory 52%, width 4
+26 Dec 03:39:40 rest calls 300 {'answered': 300} | 29.7 a minute | left 3428 | free memory 49%, width 4
+26 Dec 03:42:29 rest calls 400 {'answered': 400} | 31.0 a minute | left 3328 | free memory 60%, width 4
+26 Dec 03:45:03 rest calls 500 {'answered': 500} | 32.3 a minute | left 3228 | free memory 64%, width 4
+26 Dec 03:47:32 rest calls 600 {'answered': 600} | 33.4 a minute | left 3128 | free memory 52%, width 4
+26 Dec 03:49:59 rest calls 700 {'answered': 700} | 34.3 a minute | left 3028 | free memory 49%, width 4
+26 Dec 03:52:22 rest calls 800 {'answered': 800} | 35.1 a minute | left 2928 | free memory 54%, width 4
+26 Dec 03:54:48 rest calls 900 {'answered': 900} | 35.7 a minute | left 2828 | free memory 53%, width 4
+26 Dec 03:57:11 rest calls 1000 {'answered': 1000} | 36.2 a minute | left 2728 | free memory 49%, width 4
+26 Dec 03:59:34 rest calls 1100 {'answered': 1100} | 36.7 a minute | left 2628 | free memory 50%, width 4
+26 Dec 04:03:26 rest calls 1200 {'answered': 1200} | 35.4 a minute | left 2528 | free memory 43%, width 4
+26 Dec 04:07:15 rest calls 1300 {'answered': 1300} | 34.5 a minute | left 2428 | free memory 33%, width 4
+26 Dec 04:11:02 rest calls 1400 {'answered': 1400} | 33.8 a minute | left 2328 | free memory 31%, width 4
+26 Dec 04:14:46 rest calls 1500 {'answered': 1500} | 33.2 a minute | left 2228 | free memory 74%, width 4
+26 Dec 04:18:32 rest calls 1600 {'answered': 1600} | 32.7 a minute | left 2128 | free memory 73%, width 4
+26 Dec 04:22:21 rest calls 1700 {'answered': 1700} | 32.2 a minute | left 2028 | free memory 54%, width 4
+26 Dec 04:24:45 rest STOPS: usage limit near or reached
+26 Dec 11:55:55 rest ended: usage limit near or reached | {'answered': 1768} | with an answer 1768 of 3728 | still open 1960 | 3.5 calls a minute
+26 Dec 11:55:55 rest exit 3
+26 Dec 11:55:55 rest goes on at 26 Dec 11:56
+26 Dec 11:56:57 rest texts 3728 | answered before 1768 | closed 0 | to ask 1960
+26 Dec 12:00:15 rest calls 100 {'answered': 100} | 30.4 a minute | left 1860 | free memory 47%, width 4
+26 Dec 12:03:19 rest calls 200 {'answered': 200} | 31.5 a minute | left 1760 | free memory 68%, width 4
+26 Dec 12:06:15 rest calls 300 {'answered': 300} | 32.3 a minute | left 1660 | free memory 68%, width 4
+26 Dec 12:09:08 rest calls 400 {'answered': 400} | 32.8 a minute | left 1560 | free memory 69%, width 4
+26 Dec 12:11:54 rest calls 500 {'answered': 500} | 33.5 a minute | left 1460 | free memory 67%, width 4
+26 Dec 12:14:48 rest calls 600 {'answered': 600} | 33.6 a minute | left 1360 | free memory 68%, width 4
+26 Dec 12:17:32 rest calls 700 {'answered': 700} | 34.0 a minute | left 1260 | free memory 68%, width 4
+26 Dec 12:20:04 rest calls 800 {'answered': 800} | 34.6 a minute | left 1160 | free memory 68%, width 4
+26 Dec 12:22:46 rest calls 900 {'answered': 900} | 34.9 a minute | left 1060 | free memory 68%, width 4
+26 Dec 12:25:25 rest calls 1000 {'answered': 1000} | 35.1 a minute | left 960 | free memory 68%, width 4
+26 Dec 12:28:04 rest calls 1100 {'answered': 1100} | 35.3 a minute | left 860 | free memory 70%, width 4
+26 Dec 12:30:43 rest calls 1200 {'answered': 1200} | 35.5 a minute | left 760 | free memory 70%, width 4
+26 Dec 12:33:13 rest calls 1300 {'answered': 1300} | 35.8 a minute | left 660 | free memory 51%, width 4
+26 Dec 12:35:59 rest calls 1400 {'answered': 1400} | 35.9 a minute | left 560 | free memory 69%, width 4
+26 Dec 12:38:57 rest calls 1500 {'answered': 1500} | 35.7 a minute | left 460 | free memory 51%, width 4
+26 Dec 12:41:45 rest calls 1600 {'answered': 1600} | 35.7 a minute | left 360 | free memory 55%, width 4
+26 Dec 12:44:29 rest calls 1700 {'answered': 1700} | 35.8 a minute | left 260 | free memory 36%, width 4
+26 Dec 12:47:09 rest calls 1800 {'answered': 1800} | 35.9 a minute | left 160 | free memory 59%, width 4
+26 Dec 12:49:45 rest calls 1900 {'answered': 1900} | 36.0 a minute | left 60 | free memory 53%, width 4
+26 Dec 12:51:16 rest ended: all asked | {'answered': 1960} | with an answer 3728 of 3728 | still open 0 | 36.1 calls a minute
+26 Dec 12:51:16 rest exit 0
+26 Dec 12:51:18 $ src/reader_file.py out/last/labels_reader.json -> exit 0 
+labels for 7031 texts | {'zone': 1360, 'zone_answered': 1360, 'rest': 3728, 'rest_answered': 3728, 'sanskrit': 1943, 'sanskrit_answered': 1943} | texts outside the zone read by the reader too
+26 Dec 12:51:18 $ src/make_zip.py out/last/labels_reader.json data/test/2_test.json zips/final_v3.zip -> exit 0 
+valid: 7031 records, every id once, sha256 e421e68527199d6498dbdb356b18d32b38aba1b8a5f57f7af902cb2a9fb52ab6
+26 Dec 12:51:18 $ src/check_zip.py zips/final_v3.zip data/test/2_test.json zips/final_v2.zip -> exit 0 
+zips/final_v3.zip
+sha256 e421e68527199d6498dbdb356b18d32b38aba1b8a5f57f7af902cb2a9fb52ab6
+7031 records, ids and form as in the accepted file, 1040 labels differ from it
+Ancient Greek: LLM 473, human 459
+Arabic: LLM 1405, human 389
+Classical Chinese: LLM 1098, human 570
+Latin: LLM 350, human 344
+Sanskrit: LLM 970, human 973

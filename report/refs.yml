@@ -1,0 +1,32 @@
+lora:
+  type: article
+  title: "LoRA: Low-Rank Adaptation of Large Language Models"
+  author: ["Hu, Edward J.", "Shen, Yelong", "Wallis, Phillip", "Allen-Zhu, Zeyuan", "Li, Yuanzhi", "Wang, Shean", "Wang, Lu", "Chen, Weizhu"]
+  date: 2021
+  serial-number:
+    arxiv: "2106.09685"
+  url: https://arxiv.org/abs/2106.09685
+qwen:
+  type: article
+  title: "Qwen3 Technical Report"
+  author: ["Yang, An", "Li, Anfeng", "Yang, Baosong", "Zhang, Beichen", "Hui, Binyuan", "Zheng, Bo", "Yu, Bowen", "Gao, Chang"]
+  date: 2025
+  serial-number:
+    arxiv: "2505.09388"
+  url: https://arxiv.org/abs/2505.09388
+mmbert:
+  type: article
+  title: "mmBERT: A Modern Multilingual Encoder with Annealed Language Learning"
+  author: ["Marone, Marc", "Weller, Orion", "Fleshman, William", "Yang, Eugene", "Lawrie, Dawn", "Van Durme, Benjamin"]
+  date: 2025
+  serial-number:
+    arxiv: "2509.06888"
+  url: https://arxiv.org/abs/2509.06888
+xlmr:
+  type: article
+  title: "Unsupervised Cross-lingual Representation Learning at Scale"
+  author: ["Conneau, Alexis", "Khandelwal, Kartikay", "Goyal, Naman", "Chaudhary, Vishrav", "Wenzek, Guillaume", "Guzmán, Francisco", "Grave, Edouard", "Ott, Myle", "Zettlemoyer, Luke", "Stoyanov, Veselin"]
+  date: 2020
+  serial-number:
+    arxiv: "1911.02116"
+  url: https://arxiv.org/abs/1911.02116

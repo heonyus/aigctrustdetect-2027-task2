@@ -1,0 +1,24 @@
+c1 zone 113 of 3024 | human 45 LLM 68 | asked 68
+c2 zone 331 of 3699 | human 144 LLM 187 | asked 201
+c1 texts 68 already answered 25 about 0.4 hours
+   25 of 43 12.5 minutes
+c1 answered 68 without answer 0
+c2 texts 201 already answered 0 about 1.7 hours
+   25 of 201 12.9 minutes
+   50 of 201 25.8 minutes
+   75 of 201 38.7 minutes
+   100 of 201 51.7 minutes
+[stopped by an error: no space left on the disk; the same command went on later and asked no text twice]
+c1 zone 113 of 3024 | human 45 LLM 68 | asked 68
+c2 zone 331 of 3699 | human 144 LLM 187 | asked 201
+c1 texts 68 already answered 68 about 0.0 hours
+c1 answered 68 without answer 0
+c2 texts 201 already answered 121 about 0.7 hours
+   25 of 80 12.5 minutes
+   50 of 80 25.4 minutes
+   75 of 80 38.4 minutes
+c2 answered 201 without answer 0
+c1: answers 81 (human 35, LLM 46), AUC of the reader there 1.000, of the system 0.796; right at .5: reader 0.95, system 0.68 | from c2: {'w': 2, 't': 0.3, 'on': [0, 1, 2, 3]} | weighted error 0.0123 -> 0.0032, by language [0.0287, 0.0026, 0.0068, 0.0113] -> [0.0071, 0.001, 0.0, 0.0047]
+c2: answers 201 (human 88, LLM 113), AUC of the reader there 0.990, of the system 0.795; right at .5: reader 0.96, system 0.71 | from c1: {'w': 2, 't': 0.3, 'on': [0, 1, 2, 3]} | weighted error 0.0380 -> 0.0144, by language [0.0444, 0.0018, 0.0845, 0.0214] -> [0.0099, 0.0, 0.0449, 0.0026]
+mean weighted error 0.0252 -> 0.0088 (-65%): PASSED, final {'w': 2, 't': 0.3, 'on': [0, 1, 2, 3]}
+24 Dec 03:20:59 reader check over, exit 0
